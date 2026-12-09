@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>משרד עו״ד רפאל גד רוט</title>
-<meta name="description" content="משרד עו״ד רפאל גד רוט - ייעוץ וייצוג משפטי בנזיקין, דיני משפחה, צוואות, דיני סייבר, משפט מנהלי ומקרקעין. בכל הארץ.">
-<meta property="og:title" content="משרד עו״ד רפאל גד רוט">
-<meta property="og:description" content="ייעוץ וייצוג משפטי - נזיקין, משפחה, צוואות, סייבר, מנהלי, מקרקעין.">
+<title>עו״ד רפאל גד רוט | משפט מנהלי, נזיקין, צוואות ובוררות בינלאומית | ירושלים</title>
+<meta name="description" content="משרד עו״ד בירושלים: משפט מנהלי, נזיקין, צוואות ובוררות בינלאומית. ייצוג אישי בשפה ברורה. שיחת היכרות: 050-5542224.">
+<meta property="og:title" content="עו״ד רפאל גד רוט | ירושלים">
+<meta property="og:description" content="משפט מנהלי, נזיקין, צוואות ובוררות בינלאומית. ייצוג אישי וישיר.">
 <meta property="og:image" content="https://rafaelroth.com/logo.png">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://rafaelroth.com/">
@@ -23,7 +23,8 @@
   "email": "office@rafaelroth.com",
   "image": "https://rafaelroth.com/logo.png",
   "areaServed": { "@type": "Country", "name": "Israel" },
-  "knowsAbout": ["נזיקין", "דיני משפחה", "צוואות וירושה", "דיני סייבר", "משפט מנהלי", "מקרקעין"],
+  "knowsAbout": ["משפט מנהלי", "נזיקין", "צוואות וירושה", "בוררות בינלאומית", "גישור"],
+  "address": { "@type": "PostalAddress", "streetAddress": "המלך ג'ורג' 20", "addressLocality": "ירושלים", "addressCountry": "IL" },
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
     "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
@@ -114,6 +115,15 @@
     .hero h1 { font-size:38px; }
     .hero img { width:220px; }
   }
+
+  .about { display:flex; gap:28px; align-items:center; flex-wrap:wrap; }
+  .about img { width:180px; max-width:100%; height:auto; border-radius:12px; }
+  .about-text { flex:1 1 320px; }
+  .about-text p { margin:0 0 12px; color:var(--ink2); font-size:16px; line-height:1.75; }
+  .about-text .lic { font-size:13px; }
+  .also { color:var(--ink2); font-size:14px; margin-top:16px; }
+  .also a { color:var(--navy); }
+  @media (min-width:768px) { #areas .grid { grid-template-columns:1fr 1fr; } }
 </style>
 </head>
 <body>
@@ -136,35 +146,46 @@
 <main class="wrap" id="main">
   <section class="hero">
     <img src="logo.png" alt="לוגו משרד עו״ד רפאל גד רוט">
-    <h1>משרד עו״ד רפאל גד רוט</h1>
-    <p class="tagline">ייעוץ וייצוג משפטי בכל רחבי הארץ</p>
-    <a class="cta" href="#contact">ליצירת קשר</a>
+    <h1>עו״ד רפאל גד רוט</h1>
+    <p class="tagline">משפט מנהלי. נזיקין. צוואות. בוררות בינלאומית.</p>
+    <p class="tagline">מבין את החוק, ומבין את האנשים שמאחוריו.</p>
+    <a class="cta" href="#contact">קבעו שיחת היכרות</a>
+  </section>
+
+  <section id="about">
+    <h2>אודות</h2>
+    <div class="about">
+      <img src="rafael-about.jpg" alt="עו״ד רפאל גד רוט">
+      <div class="about-text">
+        <p>אני רפאל גד רוט, עורך דין בירושלים. סיימתי תואר ראשון ושני במשפטים באוניברסיטה העברית, כולל תואר שני בגישור ובבוררות מסחרית בינלאומית, ותואר ראשון נוסף בפסיכולוגיה ותקשורת.</p>
+        <p>השילוב הזה מגדיר את העבודה שלי: דיוק משפטי מצד אחד, והבנה של אנשים, של לחץ ושל מה שחשוב ללקוח מצד שני. לא כל סכסוך צריך להסתיים באולם בית משפט, ולא כל תיק צריך להתנהל באותה דרך. אני עובד בעברית ובגרמנית.</p>
+        <p class="lic">מ.ר. 106821</p>
+      </div>
+    </div>
   </section>
 
   <section id="areas">
-    <h2>תחומי התמחות</h2>
+    <h2>ארבעה תחומים</h2>
     <div class="grid">
-      <div class="card"><div class="name"><a href="/torts/">נזיקין</a></div><p class="desc">נפגעתם ומגיע לכם פיצוי? המשרד מייצג נפגעים בתביעות נזיקין בכל הארץ. אנו בונים כל תיק על תשתית ראייתית מוקפדת וחוות דעת מומחים, ומלווים אתכם מהערכה ראשונית ועד סיום ההליך - במו"מ או בבית המשפט. אלו חלק מהתחומים:</p><ul class="subs"><li>רשלנות רפואית</li><li>תאונות דרכים</li><li>תאונות עבודה</li><li>נזקי גוף</li><li>תביעות ביטוח וביטוח לאומי</li></ul></div>
-      <div class="card"><div class="name"><a href="/family-law/">משפחה</a></div><p class="desc">דיני משפחה דורשים רגישות לצד נחישות. המשרד מלווה לקוחות בכל סוגיות דיני המשפחה, בירושלים ובכל הארץ. אנו מסבירים את האפשרויות בשפה פשוטה ובונים יחד איתכם דרך שמגנה עליכם ועל ילדיכם. אלו חלק מהתחומים:</p><ul class="subs"><li>גירושין והסכמי גירושין</li><li>מזונות ומשמורת ילדים</li><li>הסכמי ממון</li><li>גישור ויישוב סכסוכי משפחה</li><li>אפוטרופסות</li></ul></div>
-      <div class="card"><div class="name"><a href="/wills/">צוואות</a></div><p class="desc">צוואה טובה מתחילה במחשבה מראש. המשרד מלווה בעריכת צוואה המשקפת את רצונכם במדויק. אנו דואגים שהמסמך יעמוד בכל דרישות החוק וישמור על רצונכם במלואו. אלו חלק מהתחומים:</p><ul class="subs"><li>צוואות פרימיום - בשיטת צירלין</li><li>עריכת צוואה וצוואות הדדיות</li><li>ייפוי כוח מתמשך</li><li>צו קיום צוואה וצו ירושה</li><li>ניהול וחלוקת עיזבון</li><li>התנגדות לצוואה</li></ul></div>
-      <div class="card"><div class="name"><a href="/cyber/">סייבר</a></div><p class="desc">החיים עברו לרשת, והמשפט שם איתם. המשרד, הפועל בצומת שבין משפט לטכנולוגיה, מטפל בסוגיות סייבר. אנו משלבים הבנה טכנולוגית עם כלים משפטיים כדי להגן על שמכם הטוב ועל העסק שלכם ברשת. אלו חלק מהתחומים:</p><ul class="subs"><li>פרטיות והגנה על מידע אישי</li><li>לשון הרע ופגיעה במוניטין ברשת</li><li>הונאות ועבירות מקוונות</li><li>הסכמי שימוש ומדיניות פרטיות לאתרים ואפליקציות</li></ul></div>
-      <div class="card"><div class="name"><a href="/administrative-law/">מנהלי</a></div><p class="desc">החלטה של רשות אינה בהכרח סוף פסוק. המשרד מייצג יחידים ועסקים מול רשויות המדינה והרשויות המקומיות. אנו בוחנים את ההחלטה, את ההליך ואת הסמכות, ובונים טיעון מסודר שישרת את האינטרס שלכם. אלו חלק מהתחומים:</p><ul class="subs"><li>עתירות ועררים מול רשויות</li><li>רישוי עסקים</li><li>בקשות חופש מידע</li><li>ייצוג מול רשויות ממשל ורשויות מקומיות</li></ul></div>
-      <div class="card"><div class="name"><a href="/real-estate/">מקרקעין</a></div><p class="desc">עסקת נדל"ן היא לרוב העסקה הגדולה בחיים. המשרד מלווה עסקאות מקרקעין בירושלים ובכל הארץ. אנו בודקים לעומק זכויות, חסמים ומסמכים, כדי שתוכלו לחתום בידיים שקטות. אלו חלק מהתחומים:</p><ul class="subs"><li>רכישה ומכירה של דירות ונכסים</li><li>חוזי שכירות</li><li>רישום זכויות בטאבו</li><li>עסקאות קבלן וקבוצות רכישה</li><li>התחדשות עירונית: תמ"א 38 ופינוי בינוי</li></ul></div>
+      <div class="card"><div class="name"><a href="/administrative-law/">משפט מנהלי</a></div><p class="desc">רשות, עירייה או גוף ציבורי פועלים נגדכם, או מתעלמים מכם? עררים, עתירות, בקשות חופש מידע ורישוי עסקים, בניסוח שלא ניתן להתעלם ממנו.</p></div>
+      <div class="card"><div class="name"><a href="/torts/">נזיקין</a></div><p class="desc">נפגעתם בגוף, ברכוש או בשמכם הטוב? התביעה נבנית על מסמכים ועל ראיות, ואני מנהל מול חברת הביטוח והצד שכנגד כדי שתתמקדו בהחלמה.</p></div>
+      <div class="card"><div class="name"><a href="/wills/">צוואות וירושות</a></div><p class="desc">צוואה ברורה חוסכת למשפחה שנים של מחלוקות. ליווי בעריכת צוואה, בייפוי כוח מתמשך, בצו ירושה ובהתנגדות לצוואה.</p></div>
+      <div class="card"><div class="name"><a href="/arbitration/">בוררות בינלאומית וגישור</a></div><p class="desc">סכסוך עם צד בחו״ל, או חוזה עם סעיף בוררות? ייצוג בהליכי בוררות וגישור, וניסוח סעיפי יישוב סכסוכים לפני שיש סכסוך.</p></div>
     </div>
-    <p class="more">ובתחומים נוספים - צרו קשר ונבדוק את העניין יחד.</p>
+    <p class="also">עוסקים גם ב<a href="/family-law/">דיני משפחה</a>, <a href="/real-estate/">מקרקעין</a> ו<a href="/cyber/">סייבר</a>. תחום אחר? כתבו לי בקצרה ואכוון אתכם, גם אם הטיפול עדיף במקום אחר.</p>
   </section>
 
 
   <section id="vision" class="vision">
-    <p class="vision-text">משרדנו משלב ידע משפטי, הבנת האדם והכרת הטכנולוגיה. אנו מאמינים שייעוץ טוב מתחיל בהקשבה ומסתיים בפתרון שמשרת את הלקוח באמת, ומלווים כל לקוח בביטחון, בצומת שבין משפט, טכנולוגיה ואדם.</p>
+    <p class="vision-text">ייעוץ טוב מתחיל בהקשבה ומסתיים בפתרון שמשרת אתכם באמת: ייצוג אישי, שפה ברורה, ועורך דין אחד שאחראי על התיק שלכם.</p>
   </section>
 
   <section id="steps">
     <h2>איך מתחילים</h2>
     <div class="grid steps-grid">
-      <div class="card"><div class="step-num">1</div><div class="name">פנייה</div><div class="detail">יצירת קשר ראשונית בטלפון, בדוא״ל או בוואטסאפ.</div></div>
-      <div class="card"><div class="step-num">2</div><div class="name">שיחת ייעוץ</div><div class="detail">שיחה להבנת הצרכים והנסיבות שלך.</div></div>
-      <div class="card"><div class="step-num">3</div><div class="name">ליווי מלא</div><div class="detail">ליווי משפטי אישי לאורך כל הדרך.</div></div>
+      <div class="card"><div class="step-num">1</div><div class="name">פונים</div><div class="detail">טלפון, וואטסאפ, דוא״ל או הטופס שלמטה.</div></div>
+      <div class="card"><div class="step-num">2</div><div class="name">שיחת היכרות</div><div class="detail">אני מבין את המצב ואומר לכם בכנות אם ואיך אפשר לעזור.</div></div>
+      <div class="card"><div class="step-num">3</div><div class="name">מתחילים לעבוד</div><div class="detail">תוכנית ברורה, מחיר מוסכם מראש ועדכונים לאורך הדרך.</div></div>
     </div>
   </section>
 
@@ -173,7 +194,7 @@
     <div class="contact-list">
       <div class="contact-row"><span class="label">טלפון</span><a class="value" href="tel:+972505542224">050-5542224</a></div>
       <div class="contact-row"><span class="label">דוא״ל</span><a class="value" href="mailto:office@rafaelroth.com">office@rafaelroth.com</a></div>
-      <div class="contact-row"><span class="label">כתובת המשרד</span><span class="value he">ירושלים</span></div>
+      <div class="contact-row"><span class="label">כתובת המשרד</span><span class="value he">המלך ג'ורג' 20, ירושלים</span></div>
       <div class="contact-row"><span class="label">שעות פעילות</span><span class="value he">ראשון-חמישי, 08:00-18:00</span></div>
     </div>
     <a class="wa-btn" href="https://wa.me/972505542224" target="_blank" rel="noopener" aria-label="שליחת הודעת וואטסאפ למשרד">
